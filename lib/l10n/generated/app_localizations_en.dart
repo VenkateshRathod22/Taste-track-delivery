@@ -42,7 +42,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get actionViewRequest => 'View request';
 
   @override
-  String get appTitle => 'RapidMart Rider';
+  String get appTitle => 'Taste Delivary Rider';
 
   @override
   String applicationRejected(String reason) {

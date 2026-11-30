@@ -11,7 +11,7 @@
   "actionSignOut": "Sign out",
   "actionUpload": "Upload",
   "actionViewRequest": "View request",
-  "appTitle": "RapidMart Rider",
+  "appTitle": "Taste Delivary Rider",
   "applicationRejected": "Your application needs changes: {reason}",
   "@applicationRejected": {
     "placeholders": {

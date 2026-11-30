@@ -42,7 +42,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get actionViewRequest => 'Voir la demande';
 
   @override
-  String get appTitle => 'RapidMart Livreur';
+  String get appTitle => 'Taste Delivary Livreur';
 
   @override
   String applicationRejected(String reason) {

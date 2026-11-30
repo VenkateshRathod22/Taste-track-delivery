@@ -102,6 +102,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "414180735356-b8e972t5cvnoh19f9ovuo5h8nmjcb0ef.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.tracks2",
+            "certificate_hash": "7bee2aa2354c0883850bfaabaf2a8437eb066f37"
+          }
+        },
+        {
           "client_id": "414180735356-k9apgn5pvfac5rc4q5ggmr9j1vev0fo9.apps.googleusercontent.com",
           "client_type": 3
         }

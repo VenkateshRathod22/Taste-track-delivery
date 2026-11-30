@@ -42,7 +42,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get actionViewRequest => 'Talebi görüntüle';
 
   @override
-  String get appTitle => 'RapidMart Kurye';
+  String get appTitle => 'Taste Delivary Kurye';
 
   @override
   String applicationRejected(String reason) {

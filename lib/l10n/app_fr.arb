@@ -11,7 +11,7 @@
   "actionSignOut": "Se déconnecter",
   "actionUpload": "Téléverser",
   "actionViewRequest": "Voir la demande",
-  "appTitle": "RapidMart Livreur",
+  "appTitle": "Taste Delivary Livreur",
   "applicationRejected": "Votre candidature doit être modifiée : {reason}",
   "authErrorCodeExpired": "Ce code a expiré. Envoyez-en un nouveau.",
   "authErrorGeneric": "Impossible de vous connecter. Réessayez.",

@@ -11,7 +11,7 @@
   "actionSignOut": "Cerrar sesión",
   "actionUpload": "Subir",
   "actionViewRequest": "Ver solicitud",
-  "appTitle": "RapidMart Repartidor",
+  "appTitle": "Taste Delivary Repartidor",
   "applicationRejected": "Tu solicitud necesita cambios: {reason}",
   "authErrorCodeExpired": "Este código caducó. Envía uno nuevo.",
   "authErrorGeneric": "No pudimos iniciar tu sesión. Inténtalo de nuevo.",

@@ -11,7 +11,7 @@
   "actionSignOut": "Çıkış yap",
   "actionUpload": "Yükle",
   "actionViewRequest": "Talebi görüntüle",
-  "appTitle": "RapidMart Kurye",
+  "appTitle": "Taste Delivary Kurye",
   "applicationRejected": "Başvurunuzda değişiklik gerekiyor: {reason}",
   "authErrorCodeExpired": "Bu kodun süresi doldu. Yeni bir kod gönderin.",
   "authErrorGeneric": "Giriş yapamadık. Tekrar deneyin.",

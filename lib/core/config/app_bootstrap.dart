@@ -133,7 +133,7 @@ class AppBranding {
   });
 
   /// Used only until the first bootstrap (then cached across launches).
-  static const defaultSiteTitle = 'RapidMart';
+  static const defaultSiteTitle = 'Taste Delivary';
 
   final String siteTitle;
 

@@ -177,7 +177,7 @@ abstract class AppLocalizations {
   /// No description provided for @appTitle.
   ///
   /// In en, this message translates to:
-  /// **'RapidMart Rider'**
+  /// **'Taste Delivary Rider'**
   String get appTitle;
 
   /// No description provided for @applicationRejected.
