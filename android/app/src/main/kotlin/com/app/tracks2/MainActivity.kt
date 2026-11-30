@@ -1,4 +1,4 @@
-package com.rapidmart.rapidmart_delivery
+package com.app.tracks2
 
 import android.annotation.SuppressLint
 import android.app.NotificationManager
