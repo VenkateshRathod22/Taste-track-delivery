@@ -13,6 +13,7 @@ import android.view.WindowManager
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
+import com.rapidmart.rapidmart_delivery.RiderWatchdog
 
 /**
  * Device checks the rider needs before going online (see
