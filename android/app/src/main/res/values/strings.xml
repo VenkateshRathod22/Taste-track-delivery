@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launcher label, the same in every language (as on iOS). An operator
+         build can override it in src/<flavor>/res/values/strings.xml. -->
+    <string name="app_name">RapidMart Delivery</string>
+</resources>
