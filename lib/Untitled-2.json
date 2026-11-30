@@ -1,0 +1,1056 @@
+{
+  "@@locale": "en",
+  "actionAccept": "Accept",
+  "actionClose": "Close",
+  "actionContinue": "Continue",
+  "actionContinueDelivery": "Continue delivery",
+  "actionDecline": "Decline",
+  "actionDone": "Done",
+  "actionGotIt": "Got it",
+  "actionRetry": "Try again",
+  "actionSignOut": "Sign out",
+  "actionUpload": "Upload",
+  "actionViewRequest": "View request",
+  "appTitle": "Taste Delivary Rider",
+  "applicationRejected": "Your application needs changes: {reason}",
+  "@applicationRejected": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "authErrorCodeExpired": "This code has expired. Send a new one.",
+  "authErrorGeneric": "We couldn't sign you in. Try again.",
+  "authErrorInvalidPhone": "Enter a valid phone number.",
+  "authErrorTooMany": "Too many attempts. Wait a few minutes and try again.",
+  "authErrorWrongAccount": "This number is registered as a customer or store. Use a different number to ride.",
+  "authErrorWrongCode": "That code isn't right. Check the SMS and try again.",
+  "badgeCollect": "Collect {amount}",
+  "@badgeCollect": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "badgeDelivered": "Delivered",
+  "badgeOnTheWay": "On the way",
+  "badgePrepaid": "Prepaid",
+  "cashActivity": "Recent cash activity",
+  "cashEmpty": "No cash collected yet. Cash-on-delivery orders show up here.",
+  "cashHolding": "Cash you're holding",
+  "cashHowToSettle": "How to hand in cash",
+  "cashLimit": "Hand in cash before you reach {limit}",
+  "@cashLimit": {
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "cashOverLimit": "You're over the cash limit. Hand in cash before taking more cash orders.",
+  "cashSupportPhone": "Questions? Call {phone}",
+  "@cashSupportPhone": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "cashTitle": "Cash in hand",
+  "customerFallback": "Customer",
+  "dashboardActive": "Active delivery",
+  "dashboardAvailable": "Requests near you",
+  "dashboardGreeting": "Welcome back",
+  "dashboardNoRequests": "No requests nearby right now. We'll notify you when one comes in.",
+  "dashboardRoute": "Route",
+  "dashboardSuspended": "Your account is suspended, so you can't take new deliveries. Contact support to sort it out.",
+  "deliveriesNoActive": "No deliveries in progress.",
+  "deliveriesNone": "No deliveries yet.",
+  "docDrivingLicense": "Driving licence",
+  "docHintLicense": "Valid licence for your vehicle",
+  "docHintNationalId": "Front side, all corners visible",
+  "docHintPhoto": "A clear photo of your face, no sunglasses",
+  "docHintRegistration": "Registration card for the plate you entered",
+  "docNationalId": "National ID",
+  "docProfilePhoto": "Profile photo",
+  "docStatusReview": "In review",
+  "docVehicleRegistration": "Vehicle registration",
+  "documentMissing": "Missing",
+  "documentUploaded": "Uploaded",
+  "documentsChooseSource": "Add a photo",
+  "documentsIncomplete": "Upload every required document to continue.",
+  "documentsPrivacy": "Your documents are used only to verify you and are never shown to customers.",
+  "documentsSubtitle": "Every rider is verified before going live. Clear photos get approved faster.",
+  "documentsTitle": "Verify your identity",
+  "earningsAllTime": "Earned (all time)",
+  "earningsCashHeld": "Cash you're holding",
+  "earningsNet": "Owed to you",
+  "earningsPerDelivery": "Per delivery",
+  "earningsPeriodTotal": "Earned",
+  "earningsReconciliation": "Balance",
+  "errorGeneric": "Something went wrong. Try again.",
+  "errorOffline": "You're offline. Check your connection and try again.",
+  "fieldAccountHolder": "Account holder name",
+  "fieldAccountNumber": "Account number or IBAN",
+  "fieldBankName": "Bank",
+  "fieldCity": "City",
+  "fieldEmailOptional": "Email (optional)",
+  "fieldFullName": "Full name",
+  "fieldLicense": "Driving licence number",
+  "fieldPhone": "Phone",
+  "fieldPlate": "Plate number",
+  "fieldVehicleColor": "Colour (optional)",
+  "fieldVehicleModel": "Make & model (optional)",
+  "fieldWalletName": "Wallet",
+  "fieldWalletNumber": "Wallet number",
+  "flowActionArrived": "Arrived at drop-off",
+  "flowActionHeadToStore": "Head to the store",
+  "flowActionPickedUp": "I've picked up the order",
+  "flowActionStartTrip": "Start trip to customer",
+  "flowCall": "Call",
+  "flowItems": "Items",
+  "flowNoLocation": "No location for this stop. Call them for directions.",
+  "flowNoPhone": "No phone number for this stop.",
+  "flowStageAssigned": "New job — head to the store",
+  "flowStagePickedUp": "Order collected",
+  "flowStageToCustomer": "On the way to the customer",
+  "flowStageToStore": "Collect the order",
+  "flowStoreNotReady": "The store hasn't packed this order yet. Wait a moment and try again.",
+  "flowStorePreparing": "The store is still preparing this order.",
+  "flowStoreReady": "Packed and ready for pickup.",
+  "helpCall": "Call support",
+  "helpEmail": "Email",
+  "helpNoContact": "Support contact details haven't been set up yet. Ask your area manager.",
+  "helpPhone": "Phone",
+  "helpSendEmail": "Send an email",
+  "itemCount": "{count, plural, =1{1 item} other{{count} items}}",
+  "@itemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "languageApplied": "Language updated",
+  "languageSubtitle": "Choose the language you want to use in the app.",
+  "navDeliveries": "Deliveries",
+  "navEarnings": "Earnings",
+  "navHome": "Home",
+  "navProfile": "Profile",
+  "onlineSubtitle": "Receiving nearby requests",
+  "payoutBank": "Bank account",
+  "payoutMobileWallet": "Mobile wallet",
+  "payoutPrivacy": "Account numbers are encrypted and only used to pay you.",
+  "payoutSubmit": "Submit for review",
+  "payoutSubtitle": "Where should we send your earnings?",
+  "periodMonth": "Month",
+  "periodWeek": "Week",
+  "personalSubtitle": "This is how stores and customers will recognise you.",
+  "personalTitle": "Your details",
+  "podCashConfirmed": "Cash collected · {amount}",
+  "@podCashConfirmed": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "podCollectCashHint": "Collect the exact amount before handing over the order.",
+  "podComplete": "Complete delivery",
+  "podCompleted": "Delivery complete · you earned {amount}",
+  "@podCompleted": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "podConfirmCash": "I collected {amount}",
+  "@podConfirmCash": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "podConfirmCashFirst": "Confirm you collected the cash first.",
+  "podPhotoHint": "Optional — helps if there's a question later",
+  "podPhotoLabel": "Proof of delivery",
+  "podPhotoTitle": "Take a photo at the door",
+  "podRetake": "Retake photo",
+  "podTitle": "Confirm delivery",
+  "profileAppSection": "App",
+  "profileApproved": "Approved rider",
+  "profileArea": "Area",
+  "profileHelp": "Help & support",
+  "profileLanguage": "Language",
+  "profileRating": "Rating",
+  "profileRiderSection": "Rider",
+  "profileSince": "Since {year}",
+  "@profileSince": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "profileVehicle": "Vehicle & documents",
+  "requestPayout": "You'll earn",
+  "requestSubtitle": "Pick up at {store}",
+  "@requestSubtitle": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "requestSubtitleGeneric": "A delivery near you",
+  "requestTitle": "New delivery request",
+  "reviewCheckStatus": "Check status",
+  "reviewEta": "Usually within 1–2 business days",
+  "reviewNotice": "We'll notify you as soon as there's a decision.",
+  "reviewStatusLabel": "Approval status",
+  "reviewStepApproved": "Approved — go online",
+  "reviewStepApprovedSub": "Start accepting delivery requests",
+  "reviewStepDocumentsSub": "Uploaded and saved",
+  "reviewStepPending": "Under review",
+  "reviewStepPendingSub": "Our team is checking your documents",
+  "reviewStepProfile": "Profile & vehicle",
+  "reviewStepProfileSub": "Your details are complete",
+  "reviewStillPending": "Still under review. We'll notify you when it's done.",
+  "reviewSubtitle": "Your application is with our team. We'll let you know the moment you're approved.",
+  "reviewTitle": "Application under review",
+  "routeDropTo": "Drop · {name}",
+  "@routeDropTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "routeJobs": "Jobs",
+  "routeOpenNext": "Go to next stop",
+  "routePickupAt": "Pick up · {name}",
+  "@routePickupAt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "routeTitle": "Your route",
+  "signInChangeNumber": "Change number",
+  "signInCodeSubtitle": "Enter the 6-digit code we sent to {phone}.",
+  "@signInCodeSubtitle": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "signInCodeTitle": "Enter the code",
+  "signInPhoneHint": "Phone number",
+  "signInPhoneSubtitle": "We'll text you a 6-digit code to verify it.",
+  "signInPhoneTitle": "Enter your phone",
+  "signInResend": "Resend code",
+  "signInSendCode": "Send code",
+  "signInVerify": "Verify",
+  "sourceCamera": "Take a photo",
+  "sourceGallery": "Choose from gallery",
+  "statCashHeld": "Cash held",
+  "statDeliveries": "Deliveries",
+  "statDeliveriesToday": "Today",
+  "statEarnedToday": "Earned today",
+  "statThisWeek": "This week",
+  "tabActive": "Active",
+  "tabHistory": "History",
+  "tabToday": "Today",
+  "vehicleBicycle": "Bicycle",
+  "vehicleBike": "Motorbike",
+  "vehicleCar": "Car",
+  "vehicleSubtitle": "How will you be delivering?",
+  "vehicleTitle": "Your vehicle",
+  "vehicleType": "Vehicle type",
+  "vehicleWalk": "On foot",
+  "onbBack": "Back",
+  "onbCancel": "Cancel",
+  "onbSignOutTitle": "Sign out?",
+  "onbSignOutBody": "Your progress is saved. Sign in again with the same number to continue.",
+  "onbStep": "Step {step} of {total}",
+  "@onbStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onbFillRequired": "Add your name, city and delivery area to continue.",
+  "onbEmailInvalid": "Enter a valid email address.",
+  "onbDateOfBirth": "Date of birth (optional)",
+  "onbDateOfBirthHint": "Select a date",
+  "onbVehicleModelHint": "e.g. 125cc motorbike",
+  "onbVehicleFillRequired": "Add your plate and licence number to continue.",
+  "onbCannotOpen": "Couldn't open {url}",
+  "@onbCannotOpen": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "zoneLabel": "Delivery area",
+  "zoneHint": "Choose your area",
+  "zonePickerTitle": "Where will you deliver?",
+  "zonePickerSubtitle": "You'll get requests from stores in this area.",
+  "zoneSearchHint": "Search areas",
+  "zoneEmpty": "No delivery areas are open in your market yet. Contact support.",
+  "zoneNoMatch": "No areas match your search.",
+  "zoneLoadFailed": "Couldn't load delivery areas.",
+  "zoneRequired": "Choose the area you'll deliver in.",
+  "docStatusApproved": "Approved",
+  "docStatusRejected": "Needs a new photo",
+  "docRejectedReason": "Rejected: {reason}",
+  "@docRejectedReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "docRejectedNoReason": "Rejected. Upload a clearer photo.",
+  "docReplace": "Replace",
+  "docReupload": "Re-upload",
+  "docUploadingPercent": "Uploading {percent}%",
+  "@docUploadingPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "docSaving": "Saving…",
+  "docContinue": "Continue to earnings payout",
+  "docFixRejected": "Some documents need a new photo. Replace them to continue.",
+  "docManageTitle": "Your documents",
+  "docManageSubtitle": "Replace any document our team asked you to fix.",
+  "docReplaced": "Document uploaded. We'll review it shortly.",
+  "payout2Title": "Earnings payout",
+  "payout2FillRequired": "Fill in all earnings payout details to continue.",
+  "payout2BankHint": "Your bank's name",
+  "payout2WalletHint": "Your mobile wallet provider",
+  "payout2AccountHint": "Account number or IBAN",
+  "payout2WalletNumberHint": "Number linked to the wallet",
+  "payout2KeepSaved": "Leave blank to keep the saved number {masked}.",
+  "@payout2KeepSaved": {
+    "placeholders": {
+      "masked": {
+        "type": "String"
+      }
+    }
+  },
+  "payout2Saved": "Earnings payout details saved.",
+  "payout2Reverify": "Changed details are re-verified by our team before your next payout.",
+  "payout2PendingVerification": "Re-verification pending",
+  "payout2Save": "Save changes",
+  "payout2Change": "Change payout details",
+  "payout2AccountInvalid": "Enter a valid account number.",
+  "payout2NoChanges": "Nothing to save.",
+  "reviewAutoCheck": "We check for updates automatically.",
+  "reviewRejectedTitle": "Your application needs changes",
+  "reviewRejectedSubtitle": "Fix the items below and submit again.",
+  "reviewRejectedReason": "Note from our team",
+  "reviewFixApplication": "Fix my application",
+  "reviewDocumentsToFix": "Documents to replace",
+  "reviewSuspendedTitle": "Account suspended",
+  "reviewSuspendedSubtitle": "You can't take deliveries right now. Contact support to find out more.",
+  "reviewOpenApp": "Continue to the app",
+  "reviewStepDocuments2": "Documents & earnings payout",
+  "reviewApproved": "You're approved. Welcome aboard!",
+  "reviewContactSupport": "Contact support",
+  "signIn2Subtitle": "Start working, pick up nearby orders, and get paid for every drop.",
+  "signIn2Terms": "By continuing you agree to the {terms} and {privacy}.",
+  "@signIn2Terms": {
+    "placeholders": {
+      "terms": {
+        "type": "String"
+      },
+      "privacy": {
+        "type": "String"
+      }
+    }
+  },
+  "signIn2TermsLink": "Rider Terms",
+  "signIn2PrivacyLink": "Privacy Policy",
+  "signIn2ResendIn": "Resend in {seconds}s",
+  "@signIn2ResendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "signIn2CodeResent": "We sent you a new code.",
+  "signIn2PhoneDigits": "Enter a {digits}-digit phone number.",
+  "@signIn2PhoneDigits": {
+    "placeholders": {
+      "digits": {
+        "type": "int"
+      }
+    }
+  },
+  "signIn2LoadFailedTitle": "You're signed in",
+  "signIn2LoadFailed": "We couldn't load your rider account. Check your connection and try again.",
+  "signIn2PhoneHintIntl": "Country code and number",
+  "profile2Payout": "Earnings payout",
+  "profile2Personal": "Personal details",
+  "profile2EditTitle": "Edit personal details",
+  "profile2Saved": "Your details were updated.",
+  "profile2Save": "Save",
+  "profile2VehicleViaSupport": "To change your vehicle, contact support so we can re-verify it.",
+  "profile2ManageDocuments": "Manage documents",
+  "profile2Legal": "Terms & privacy",
+  "profile2SignOutBody": "You'll stop receiving delivery requests on this phone.",
+  "coreDocOther": "Document",
+  "coreVehicleOther": "Vehicle",
+  "coreDistanceKm": "{value} km",
+  "@coreDistanceKm": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "coreDistanceMi": "{value} mi",
+  "@coreDistanceMi": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "coreLoadFailed": "Couldn't load this. Check your connection and try again.",
+  "coreSessionExpired": "Your session has ended. Sign in again.",
+  "authErrorBanned": "This account can't be used. Contact support for help.",
+  "appTitleBrand": "{brand} Rider",
+  "@appTitleBrand": {
+    "placeholders": {
+      "brand": {
+        "type": "String"
+      }
+    }
+  },
+  "appSignInHeadline": "Deliver with {brand}",
+  "@appSignInHeadline": {
+    "placeholders": {
+      "brand": {
+        "type": "String"
+      }
+    }
+  },
+  "appCashSettleSteps": "Take the cash to your {brand} hub or transfer it as your area manager instructs. Once it's recorded, your balance updates here.",
+  "@appCashSettleSteps": {
+    "placeholders": {
+      "brand": {
+        "type": "String"
+      }
+    }
+  },
+  "appSplashFailed": "We couldn't reach {brand}. Check your connection.",
+  "@appSplashFailed": {
+    "placeholders": {
+      "brand": {
+        "type": "String"
+      }
+    }
+  },
+  "locBannerDenied": "Location is off for this app, so customers can't follow your delivery.",
+  "locBannerDeniedForever": "Location access is blocked. Turn it on in Settings so customers can follow your delivery.",
+  "locBannerServiceOff": "Location services are off. Turn them on so customers can follow your delivery.",
+  "locAllow": "Allow",
+  "locOpenSettings": "Open settings",
+  "locTurnOn": "Turn on",
+  "locTrackingTitle": "Sharing your location",
+  "locTrackingText": "The customer can follow your delivery until it's done.",
+  "locTrackingChannel": "Live delivery tracking",
+  "notifChannelJobs": "Delivery requests",
+  "notifChannelJobsDesc": "New delivery requests near you",
+  "notifChannelUpdates": "Delivery and account updates",
+  "notifChannelUpdatesDesc": "Cancelled deliveries and changes to your account",
+  "notifJobCancelled": "A delivery assigned to you was cancelled.",
+  "notifStatusChanged": "Your account status was updated.",
+  "themeAppearance": "Appearance",
+  "themeAppearanceSubtitle": "Choose how the app looks.",
+  "themeSystem": "Use device setting",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "cashEntryCollected": "Collected · {number}",
+  "@cashEntryCollected": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "cashEntryCollectedPlain": "Cash collected",
+  "cashEntryHubDeposit": "Handed in at the hub",
+  "cashEntryBankTransfer": "Bank transfer",
+  "cashEntryPayoutDeduction": "Deducted from your earnings",
+  "cashEntrySettled": "Cash handed in",
+  "cashLoadFailed": "Couldn't load your cash balance.",
+  "cashTotalCollected": "Collected (all time)",
+  "cashTotalHandedIn": "Handed in (all time)",
+  "chatButton": "Chat",
+  "chatEmpty": "No messages yet. Say hello or ask for directions.",
+  "chatHint": "Message the customer",
+  "chatLoadFailed": "Couldn't open the chat.",
+  "chatSendFailed": "Message not sent. Try again.",
+  "dashActiveCount": "{count, plural, =1{1 active delivery} other{{count} active deliveries}}",
+  "@dashActiveCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashEarningsFailed": "Couldn't load today's earnings.",
+  "dashGoOffline": "Go offline",
+  "dashStayOnline": "Stay available",
+  "dashOfflineActiveTitle": "Go offline mid-delivery?",
+  "dashOfflineActiveBody": "{count, plural, =1{You still have a delivery in progress.} other{You still have {count} deliveries in progress.}} You won't get new requests, but you must finish what you've accepted.",
+  "@dashOfflineActiveBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashOfflineEmpty": "You're offline. Go online to see and accept delivery requests.",
+  "dashOfflineStillDelivering": "You're offline, but your current delivery is still active. Finish it as usual.",
+  "dashProfileFailed": "Couldn't load your account. Check your connection and try again.",
+  "dashRequestsFailed": "Couldn't load nearby requests.",
+  "distanceKm": "{value} km",
+  "@distanceKm": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "distanceMi": "{value} mi",
+  "@distanceMi": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "earnLoadFailed": "Couldn't load your earnings.",
+  "earnStale": "Couldn't refresh — showing your last loaded numbers.",
+  "earnPaidOut": "Already paid out",
+  "earnYouOwe": "You owe",
+  "earnNetNote": "Owed to you = earned − cash you're holding − what's already been paid out. Payouts go to the account in your profile.",
+  "earnYouOweNote": "You're holding more cash than you've earned. Hand in cash to settle the difference.",
+  "earnPayoutHistory": "Payout history",
+  "earnPayoutsTitle": "Payouts",
+  "earnPayoutsEmpty": "No payouts yet. They show up here once they've been sent.",
+  "earnPayoutsFailed": "Couldn't load your payouts.",
+  "earnPayoutPeriod": "for {from} – {to}",
+  "@earnPayoutPeriod": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "earnMethodBank": "Bank transfer",
+  "earnMethodWallet": "Mobile wallet",
+  "earnMethodCash": "Cash",
+  "earnMethodOther": "Payout",
+  "flowArrivedAtStore": "I'm at the store",
+  "flowStoreKnowsYoureHere": "The store knows you're here.",
+  "flowBackToHome": "Back to home",
+  "flowCancelledTitle": "This order was cancelled",
+  "flowCancelledBody": "You don't need to deliver it. If you've already picked it up, return it to the store or follow support's instructions.",
+  "flowCancelledToast": "Order {number} was cancelled.",
+  "@flowCancelledToast": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "flowCollectCashLabel": "Collect cash on delivery",
+  "flowDeliverToLabel": "Deliver to",
+  "flowPickupFromLabel": "Pick up from",
+  "flowDirections": "Directions",
+  "flowGaveUp": "Job returned. It's been offered to other riders.",
+  "flowGiveUp": "Give up job",
+  "flowGiveUpTitle": "Give up this job?",
+  "flowGiveUpBody": "The order goes back to other riders. Doing this often can affect your account.",
+  "flowGiveUpConfirm": "Give up",
+  "flowKeepJob": "Keep job",
+  "flowProblem": "Problem?",
+  "flowReadySince": "Packed and ready since {time}.",
+  "@flowReadySince": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "flowRouteDistanceSum": "Trip distances (sum)",
+  "flowRouteOrderHint": "Suggested order: collect everything, then deliver. Distances are each trip's own, not the combined route.",
+  "flowRouteStops": "{count, plural, =1{1 stop} other{{count} stops}}",
+  "@flowRouteStops": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "flowStoreFallback": "Store",
+  "histCashCollected": "Cash collected",
+  "histDeliveredAt": "Delivered {time}",
+  "@histDeliveredAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "histDeliveredOn": "Delivered",
+  "histDistance": "Distance",
+  "histDropoff": "Drop-off",
+  "histPickup": "Pickup",
+  "histPayment": "Payment",
+  "histNoneToday": "No deliveries completed today yet.",
+  "issueTitle": "What's the problem?",
+  "issueSubtitle": "Support gets this straight away and will contact you.",
+  "issueCustomerUnreachable": "Can't reach the customer",
+  "issueWrongAddress": "Wrong or unclear address",
+  "issueStoreClosed": "Store is closed",
+  "issueNotReadyLong": "Order not ready after a long wait",
+  "issueVehicleProblem": "Problem with my vehicle",
+  "issueOther": "Something else",
+  "issueNoteHint": "Add details (optional)",
+  "issueNoteRequired": "Tell us what happened",
+  "issueSend": "Send to support",
+  "issueSent": "Reported. Support will be in touch.",
+  "jobApproxDistance": "≈ {distance}",
+  "@jobApproxDistance": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "jobCancelledBadge": "Cancelled",
+  "jobCashCapReached": "You're holding too much cash to take this cash order. Hand in cash first.",
+  "jobDetailsAfterAccept": "Customer name, phone and exact address appear after you accept.",
+  "jobDropArea": "Drop-off area",
+  "jobEtaMinutes": "{minutes, plural, =1{1 min} other{{minutes} min}}",
+  "@jobEtaMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "jobLoadFailed": "Couldn't load this. Check your connection and try again.",
+  "jobNoLongerAvailable": "This request is no longer available.",
+  "jobPayoutLabel": "Your pay",
+  "jobSecondsShort": "sec",
+  "jobShowMore": "Show more",
+  "issueGiveUpTitle": "Why are you giving up this job?",
+  "issueGiveUpSubtitle": "The order goes back to other riders and won't be offered to you again.",
+  "earnPendingPayout": "Payout on the way",
+  "earnPayoutPending": "Pending",
+  "coreOnlineTitle": "You're online",
+  "coreOfflineTitle": "You're offline",
+  "coreOfflineSubtitle": "Go online to receive requests",
+  "jobTakenByOther": "Another rider took this order.",
+  "jobOutOfArea": "This order is outside your delivery zone.",
+  "jobUnpaidAccept": "This order hasn't been paid yet. It comes back to your list once the payment is confirmed.",
+  "jobMaxActive": "{count, plural, =1{You already have an active job. Finish it before taking another.} other{You already have {count} active jobs. Finish one before taking another.}}",
+  "@jobMaxActive": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "jobGoOnlineToAccept": "Go online to accept new requests.",
+  "jobRemovedTitle": "Support took this job off your list",
+  "jobRemovedBody": "Don't pick it up. If you already have the order, follow support's instructions.",
+  "jobRemovedToast": "Order {number} was taken off your list by support.",
+  "@jobRemovedToast": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "jobAssignedToast": "Support assigned you order {number}.",
+  "@jobAssignedToast": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "podUnpaid": "The payment for this order isn't confirmed. Don't hand it over: contact support.",
+  "podCashNotConfirmed": "Confirm you collected the cash before completing this delivery.",
+  "offlineTakenTitle": "You were taken offline",
+  "offlineInactiveBody": "{minutes, plural, =1{The app didn't check in for 1 minute, so you stopped getting requests.} other{The app didn't check in for {minutes} minutes (it was closed or lost signal), so you stopped getting requests.}}",
+  "@offlineInactiveBody": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "offlineForcedBody": "Support took you offline. Go online again when you're ready, or contact support.",
+  "offlineGoOnlineAgain": "Go online",
+  "offlineDismiss": "Dismiss",
+  "profileChangedToast": "Your account details were updated.",
+  "zoneChangedToast": "Your delivery zone was changed.",
+  "zoneChangeRejectedToast": "Your zone change request was not approved.",
+  "readyTitle": "Before you go online",
+  "readySubtitle": "Fix these so you don't miss requests.",
+  "readyNotifTitle": "Notifications",
+  "readyNotifBody": "Needed to hear new requests, even when the app is closed.",
+  "readyLocationTitle": "Location",
+  "readyLocationBody": "Needed to get requests near you and share your trip with customers.",
+  "readyLocationServiceBody": "Location services are off on your phone. Turn them on.",
+  "readyBackgroundTitle": "Location in the background",
+  "readyBackgroundBody": "Choose \"Always\" so you stay online while the phone is locked.",
+  "readyBatteryTitle": "Battery optimisation",
+  "readyBatteryBody": "Let the app run in the background so you stay online with the screen off.",
+  "readyRequired": "Required",
+  "readyRecommended": "Recommended",
+  "readyDone": "Done",
+  "readyAllow": "Allow",
+  "readyGoOnline": "Go online",
+  "readyGoOnlineAnyway": "Go online anyway",
+  "onlineServiceTitle": "You're online",
+  "onlineServiceText": "Waiting for delivery requests. Go offline in the app to stop.",
+  "onlineServiceChannel": "Online status",
+  "navChooseTitle": "Open directions in",
+  "navGoogleMaps": "Google Maps",
+  "navWaze": "Waze",
+  "navAppleMaps": "Apple Maps",
+  "navRemember": "Remember my choice",
+  "navNoApp": "Couldn't open a maps app.",
+  "profileNavApp": "Navigation app",
+  "profileNavAsk": "Ask every time",
+  "flowStageAtCustomer": "At the customer's door",
+  "flowActionHandOver": "Hand over the order",
+  "flowWaitingFor": "Waiting for the customer · {elapsed}",
+  "@flowWaitingFor": {
+    "placeholders": {
+      "elapsed": {
+        "type": "String"
+      }
+    }
+  },
+  "flowWaitHint": "{minutes, plural, =1{If the customer doesn't come, you can return the order after 1 minute.} other{If the customer doesn't come, you can return the order after {minutes} minutes.}}",
+  "@flowWaitHint": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "flowWaitOver": "You've waited long enough. If the customer still hasn't come, you can return the order.",
+  "flowCustomerToldArrived": "The customer was told you're at the door.",
+  "flowCouldntDeliver": "Couldn't deliver",
+  "failedTitle": "Why couldn't you deliver?",
+  "failedSubtitle": "The order goes back to the store. Support is told straight away.",
+  "failedNoShow": "Customer isn't there",
+  "failedUnreachable": "Can't reach the customer",
+  "failedRefused": "Customer refused the order",
+  "failedWrongAddress": "Can't find the address",
+  "failedUnsafe": "Unsafe to deliver",
+  "failedAfterWait": "Available at {time}",
+  "@failedAfterWait": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "failedArriveFirst": "Tap \"Arrived at drop-off\" first",
+  "failedSend": "Return to store",
+  "failedNoteHint": "What happened? (optional)",
+  "flowStageReturning": "Take the order back to the store",
+  "flowReturningBody": "Support has been told. Return the order to {store}, then confirm below. Support may also ask you to try again.",
+  "@flowReturningBody": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "flowNoCashToCollect": "Don't collect any cash for this order.",
+  "flowActionReturned": "I've returned it to the store",
+  "flowReturnedToast": "Order {number} returned to the store.",
+  "@flowReturnedToast": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "flowReturnedTitle": "Returned to the store",
+  "flowReturnedBody": "This delivery is closed. Nothing was collected from the customer.",
+  "flowRetryDelivery": "Support asked you to try the delivery again.",
+  "flowFailedReason": "Reason: {reason}",
+  "@flowFailedReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "histReturnedBadge": "Returned",
+  "histProofPhoto": "Delivery photo",
+  "histAssignedAt": "Accepted",
+  "histPickedUpAt": "Picked up",
+  "histCancelledAt": "Cancelled",
+  "profileZonePending": "Waiting for approval to move to {zone}.",
+  "@profileZonePending": {
+    "placeholders": {
+      "zone": {
+        "type": "String"
+      }
+    }
+  },
+  "profileZoneWithdraw": "Withdraw",
+  "profileZoneRequested": "Zone change sent. Support will review it before your zone changes.",
+  "dashCashCapBanner": "You've reached your cash limit. Hand in cash to take cash orders again.",
+  "dashAtJobLimit": "{count, plural, =1{You're carrying the most jobs allowed. Finish it to take a new one.} other{You're carrying the most jobs allowed ({count}). Finish one to take a new one.}}",
+  "@dashAtJobLimit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dashNotDispatchable": "We haven't heard from the app for a while. Pull to refresh to stay online.",
+  "accountDeleteTitle": "Delete account",
+  "accountDeleteIntro": "Your account is deleted {days} days after you confirm. Until then you can sign in and cancel.",
+  "@accountDeleteIntro": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "accountDeleteIntroNow": "Your account is deleted shortly after you confirm.",
+  "accountDeleteWhatGoes": "What we delete",
+  "accountDeleteWhatStays": "What we keep",
+  "accountDeleteBlockedTitle": "Finish these first",
+  "accountDeleteReasonLabel": "Why are you leaving? (optional)",
+  "accountDeleteTypeToConfirm": "Type {word} to confirm",
+  "@accountDeleteTypeToConfirm": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteConfirmWord": "DELETE",
+  "accountDeleteButton": "Delete my account",
+  "accountDeleteCodeTitle": "Confirm it's you",
+  "accountDeleteCodeBody": "Enter the 6-digit code we sent to {phone}.",
+  "@accountDeleteCodeBody": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteCodeButton": "Confirm and delete",
+  "accountDeletePendingTitle": "Deletion scheduled",
+  "accountDeletePendingBody": "Your account will be deleted on {date}. You can still change your mind until then.",
+  "@accountDeletePendingBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteCancelButton": "Cancel deletion",
+  "accountDeleteCancelled": "Deletion cancelled. Your account stays active.",
+  "accountDeleteScheduledToast": "Your account will be deleted on {date}. Sign in before then to cancel.",
+  "@accountDeleteScheduledToast": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteReauthNeeded": "Confirm it's you by signing in again.",
+  "accountDeletePromptTitle": "Your account is scheduled for deletion",
+  "accountDeletePromptBody": "It will be deleted on {date}. Do you want to keep it?",
+  "@accountDeletePromptBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteKeepButton": "Keep my account",
+  "accountDeleteContinueButton": "Continue with deletion",
+  "accountDeleteLoadFailed": "Couldn't load your account details. Check your connection and try again.",
+  "accountDeleteWalletTitle": "Wallet",
+  "pushPrimerTitle": "Don't miss delivery jobs",
+  "pushPrimerBody": "Turn on notifications so new delivery jobs and updates reach you even when the app is in the background.",
+  "pushPrimerAllow": "Turn on notifications",
+  "pushPrimerLater": "Not now",
+  "commonRetry": "Retry",
+  "profileDeleteAccount": "Delete account",
+  "accountDeleteWalletConsent": "I understand I lose this balance",
+  "accountDeleteWalletWarning": "Your account still has {amount}. Deleting it gives that up, and it can't be paid out afterwards.",
+  "@accountDeleteWalletWarning": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "parcelBadge": "Parcel",
+  "parcelRequestTitle": "New parcel request",
+  "parcelSenderFallback": "Sender",
+  "parcelActionHeadToPickup": "Head to pickup",
+  "parcelStageToPickup": "Collect the parcel from the sender",
+  "parcelStageReturning": "Take the parcel back to the sender",
+  "parcelActionReturned": "Back at the pickup address",
+  "parcelCashAtPickup": "Sender pays cash at pickup",
+  "parcelCollectCashTitle": "Collect {amount} from the sender",
+  "@parcelCollectCashTitle": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "parcelCollectCashBody": "The sender pays this parcel in cash. Confirm you have the money before you leave.",
+  "parcelCollectCashConfirm": "I have the cash",
+  "chatUnreadBadge": "{count, plural, =1{1 unread message} other{{count} unread messages}}",
+  "@chatUnreadBadge": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "supportTicketsTitle": "My support requests",
+  "supportNewTicket": "New request",
+  "supportTicketsEmptyBody": "No support requests yet. Ask us about a delivery, your earnings or your account — we reply here.",
+  "supportLoadFailed": "We couldn't load this. Check your connection and try again.",
+  "supportNewTitle": "Contact support",
+  "supportWhatAbout": "What is it about?",
+  "supportAboutJob": "About job {number}",
+  "@supportAboutJob": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "supportMessageLabel": "Describe the problem",
+  "supportMessageHint": "Tell us what happened. Photos help.",
+  "supportAddPhoto": "Add photo",
+  "supportRemovePhoto": "Remove photo",
+  "supportSend": "Send",
+  "supportSendRequest": "Send request",
+  "supportMessageTooShort": "Please write a little more so we can help.",
+  "supportChooseCategory": "Choose what your request is about.",
+  "supportSendFailed": "We couldn't send that. Try again.",
+  "supportReplyHint": "Write a reply…",
+  "supportClose": "Close",
+  "supportReopen": "Reopen",
+  "supportClosedNote": "This request is closed. Reopen it if you still need help.",
+  "supportYou": "You",
+  "supportAgent": "Support",
+  "supportStatusOpen": "Waiting for support",
+  "supportStatusPending": "Support replied",
+  "supportStatusResolved": "Resolved",
+  "supportStatusClosed": "Closed",
+  "offerActionAccept": "Accept",
+  "offerActionDecline": "Decline",
+  "offerExpiredToast": "This request has expired.",
+  "watchdogTitle": "You're still online",
+  "watchdogBody": "The app was closed, so new jobs may not reach you. Tap to keep getting jobs.",
+  "watchdogChannel": "Online status",
+  "readyBatteryStrongBody": "Without this, your phone can close the app with the screen off: you stop getting jobs and may be taken offline.",
+  "readyJobAlertsTitle": "Job alert sound",
+  "readyJobAlertsMutedBody": "Job alerts are set to silent. Turn their sound back on so you hear new requests.",
+  "readyJobAlertsBlockedBody": "Job alerts are turned off. Turn them on or you won't know about new requests.",
+  "readyFullScreenTitle": "Requests on a locked phone",
+  "readyFullScreenBody": "Allow full-screen alerts so a new request opens even when your phone is locked.",
+  "readyStronglyRecommended": "Strongly recommended",
+  "dashBatteryRisk": "Battery saving can close the app while you're online, and you'd miss jobs.",
+  "dashBatteryFix": "Fix",
+  "declineOfferTitle": "Pass on this job?",
+  "declineOfferBody": "Skip it for now and it may come back in a few minutes if no one takes it. Decline it and you won't see it again.",
+  "declineOfferSkip": "Skip for now",
+  "declineOfferNever": "Decline",
+  "errArriveFirst": "Tap \"I've arrived\" at the address first, then wait for the customer.",
+  "errDoorstepWait": "{count, plural, =1{Please wait 1 more minute for the customer before giving up.} other{Please wait {count} more minutes for the customer before giving up.}}",
+  "@errDoorstepWait": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errOrderClosed": "This job is already finished or cancelled.",
+  "errReturnNotAllowed": "Only a job whose delivery failed can be taken back.",
+  "errUnassignNotAllowed": "You can only give a job back before you pick it up.",
+  "errZoneRequired": "Choose the zone you work in.",
+  "issueTicketTitle": "Problem reported",
+  "issueTicketBody": "Support will reply in a help ticket. You'll get a notification when they do.",
+  "issueTicketLater": "Later",
+  "issueTicketView": "View ticket",
+  "onbMoreOptions": "More options",
+  "inboxTitle": "Notifications",
+  "inboxMarkAllRead": "Mark all read",
+  "inboxEmpty": "Payouts, cash settlements, document reviews and support replies show up here.",
+  "inboxUnreadCount": "{count} new",
+  "@inboxUnreadCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "supportUnreadReplies": "{count, plural, =1{1 reply} other{{count} replies}}",
+  "@supportUnreadReplies": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errJobChanged": "This job changed in the meantime. Here's where it stands now.",
+  "loadErrorOfflineTitle": "You're offline",
+  "loadErrorOfflineBody": "Check your internet connection and try again.",
+  "loadErrorFailedTitle": "Something went wrong",
+  "loadErrorFailedBody": "We couldn't load this. Please try again in a moment.",
+  "loadErrorInlineTitle": "Couldn't load this",
+  "loadErrorInlineOfflineBody": "Check your connection.",
+  "loadErrorInlineFailedBody": "Please try again.",
+  "loadErrorMore": "Couldn't load more",
+  "loadErrorRetry": "Retry",
+  "loadErrorTryAgain": "Try again"
+}
