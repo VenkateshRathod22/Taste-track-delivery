@@ -69,6 +69,13 @@
             {
               "client_id": "456916389431-k7cj1lcbtl4rp24pqg8vtvo18aqhl2jm.apps.googleusercontent.com",
               "client_type": 3
+            },
+            {
+              "client_id": "456916389431-5vd435k2igd9s4nqo9a0o3pg3m150lhf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.feeleducation.staff"
+              }
             }
           ]
         }
@@ -82,6 +89,22 @@
         }
       },
       "oauth_client": [
+        {
+          "client_id": "456916389431-feg19dl5n98nlo2622qb9ge8nmuig9i2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.tracks2",
+            "certificate_hash": "d688018c16924ec4b10351582f0c99bb380c83a9"
+          }
+        },
+        {
+          "client_id": "456916389431-jrcfrbp3dfi8fisbsluomk7dnhjjectp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.tracks2",
+            "certificate_hash": "2b2d734d73ceb21bb6a20ee02a095c0ad6b73c8a"
+          }
+        },
         {
           "client_id": "456916389431-nrpqgbls27c2iaf90r6fvmq3tmululs0.apps.googleusercontent.com",
           "client_type": 1,
@@ -114,6 +137,13 @@
             {
               "client_id": "456916389431-k7cj1lcbtl4rp24pqg8vtvo18aqhl2jm.apps.googleusercontent.com",
               "client_type": 3
+            },
+            {
+              "client_id": "456916389431-5vd435k2igd9s4nqo9a0o3pg3m150lhf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.feeleducation.staff"
+              }
             }
           ]
         }
@@ -133,6 +163,14 @@
           "android_info": {
             "package_name": "com.feeleducation.staff",
             "certificate_hash": "7bee2aa2354c0883850bfaabaf2a8437eb066f37"
+          }
+        },
+        {
+          "client_id": "456916389431-mp4nn467v6tamtccbk5pub3ihgh03377.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.feeleducation.staff",
+            "certificate_hash": "ae63601987146087368dd5fb1b75da46b6459291"
           }
         },
         {
@@ -159,6 +197,13 @@
             {
               "client_id": "456916389431-k7cj1lcbtl4rp24pqg8vtvo18aqhl2jm.apps.googleusercontent.com",
               "client_type": 3
+            },
+            {
+              "client_id": "456916389431-5vd435k2igd9s4nqo9a0o3pg3m150lhf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.feeleducation.staff"
+              }
             }
           ]
         }
